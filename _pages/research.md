@@ -40,17 +40,25 @@ author_profile: true
 
 <img src="/images/Figure2_top8_HALE_0_65_shares_white.png" alt="HALE and lifetime spending effects by condition, split by age 0–64 and age 65+ portions" style="display:block; width:80%; max-width:80%; height:auto;">
 
+**Productivity Growth in the U.S. Medical Care Sector: An Analysis Using the U.S. Bureau of Economic Analysis's Health Care Satellite Account** (with Abe Dunn and John Romley) *International Productivity Monitor* In Press, 2026  
+[Published Version](https://csls.ca/ipm-archive/international-productivity-monitor-50th-issue/productivity-growth-in-the-u-s-medical-care-sector-an-analysis-using-the-bea-health-care-satellite-account/) | [Research Spotlight](https://apps.bea.gov/scb/spotlights/2026/0626-health-care-productivity.htm)
+
 ### Working Papers
 
 **Are Medicaid and Medicare Patients Treated Equally?** (with Abe Dunn, Eli Liebman, and Adam Shapiro)  
 Revise and Resubmit at *American Economic Journal: Economic Policy*  
 [Working Paper](/files/Medicaid_Duals.pdf)
 
-**Productivity Growth in the U.S. Medical Care Sector: An Analysis Using the U.S. Bureau of Economic Analysis's Health Care Satellite Account** (with Abe Dunn and John Romley)  
-Revise and Resubmit at *International Productivity Monitor*
-
-**Quantifying Productivity Growth in Medical Care: Twenty Years of Evidence from Nine Health Conditions** (with Abe Dunn and John Romley)
+**Quantifying Productivity Growth in Medical Care: Twenty Years of Evidence from Nine Health Conditions** (with Abe Dunn and John Romley) [Working Paper](https://www.bea.gov/sites/default/files/papers/BEA-WP2026-11.pdf)
 
 ### Work in Progress
 
 **Medicaid Enrollee and Provider Responses to the ACA Fee Bump: Leveraging MAX Data** (with Justine Mallatt)
+
+**Regional Price Parities for Health Care Services in the United States: Estimates from Commercial and Medicare Claims** (with Kun Li and Kyle Hood)
+
+**Health Care Price Growth by Price of Service**
+
+
+
+
