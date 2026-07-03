@@ -40,7 +40,8 @@ author_profile: true
 
 <img src="/images/Figure2_top8_HALE_0_65_shares_white.png" alt="HALE and lifetime spending effects by condition, split by age 0–64 and age 65+ portions" style="display:block; width:80%; max-width:80%; height:auto;">
 
-**Productivity Growth in the U.S. Medical Care Sector: An Analysis Using the U.S. Bureau of Economic Analysis's Health Care Satellite Account** (with Abe Dunn and John Romley) *International Productivity Monitor* In Press, 2026 [Published Version](https://csls.ca/ipm-archive/international-productivity-monitor-50th-issue/productivity-growth-in-the-u-s-medical-care-sector-an-analysis-using-the-bea-health-care-satellite-account/) | [Research Spotlight](https://apps.bea.gov/scb/spotlights/2026/0626-health-care-productivity.htm) 
+**Productivity Growth in the U.S. Medical Care Sector: An Analysis Using the U.S. Bureau of Economic Analysis's Health Care Satellite Account** (with Abe Dunn and John Romley) *International Productivity Monitor* In Press, 2026
+[Published Version](https://csls.ca/ipm-archive/international-productivity-monitor-50th-issue/productivity-growth-in-the-u-s-medical-care-sector-an-analysis-using-the-bea-health-care-satellite-account/) | [Research Spotlight](https://apps.bea.gov/scb/spotlights/2026/0626-health-care-productivity.htm) 
 
 
 ### Working Papers
