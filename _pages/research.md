@@ -50,7 +50,7 @@ Conditionally Accepted at *American Economic Journal: Economic Policy*
 
 ### Working Papers
 
-**Regional Price Parities for Health Care Services in the United States: Estimates from Commercial and Medicare Claims** (with Kun Li and Kyle Hood) Revise and Resubmit at *Review of Income and Wealth* [Working Paper[(https://www.bea.gov/sites/default/files/papers/bea-wp2026-17.pdf)
+**Regional Price Parities for Health Care Services in the United States: Estimates from Commercial and Medicare Claims** (with Kun Li and Kyle Hood) Revise and Resubmit at *Review of Income and Wealth* [Working Paper](https://www.bea.gov/sites/default/files/papers/bea-wp2026-17.pdf)
 
 **Quantifying Productivity Growth in Medical Care: Twenty Years of Evidence from Nine Health Conditions** (with Abe Dunn and John Romley) [Working Paper](https://www.bea.gov/sites/default/files/papers/BEA-WP2026-11.pdf)
 
